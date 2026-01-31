@@ -5,7 +5,6 @@ CodeForge is a gamified learning application designed to make programming fun, i
 ## Working Demo Video  
 [Download Demo Video ](https://raw.githubusercontent.com/pravallika0620/CodeForge_Gamified-Programming-Learning-App/main/demo/codeForge_demo_video.mp4)
 
-Watch the full demo here: https://www.youtube.com/watch?v=OS-_iOmluwI
 
 
 ## Features
